@@ -1,0 +1,363 @@
+[
+  {
+    "id": "int-001",
+    "title": "Frontend Engineering Intern",
+    "company": "Northstar Cloud",
+    "initials": "NC",
+    "brandColor": "#254edb",
+    "domain": "Frontend",
+    "mode": "Remote",
+    "location": "Remote (India)",
+    "stipend": 35000,
+    "stipendDisplay": "₹35,000/mo",
+    "paid": true,
+    "duration": "3 months",
+    "durationMonths": 3,
+    "postedDate": "2026-12-10",
+    "deadline": "2027-01-12",
+    "skills": ["HTML5", "CSS Grid", "JavaScript", "Accessibility"],
+    "summary": "Help build fast, WCAG-compliant customer dashboards using semantic HTML, modern CSS, and vanilla JavaScript modules.",
+    "responsibilities": [
+      "Implement responsive card and table layouts across mobile, tablet, and desktop breakpoints.",
+      "Audit interactive flows for keyboard accessibility, focus order, and screen-reader announcements.",
+      "Collaborate with product designers to refine component spacing, states, and typography tokens.",
+      "Write lightweight unit checks and document UI states inside the component README."
+    ],
+    "requirements": [
+      "Strong grasp of semantic HTML, Flexbox, CSS Grid, and ES6+ JavaScript.",
+      "Portfolio or GitHub link showing at least one responsive web project.",
+      "Clear written communication and comfort receiving design feedback."
+    ],
+    "perks": ["Paid monthly stipend", "Flexible remote hours", "1:1 mentorship", "Pre-placement interview opportunity"]
+  },
+  {
+    "id": "int-002",
+    "title": "Product Design (UI/UX) Intern",
+    "company": "Papertrail Studio",
+    "initials": "PS",
+    "brandColor": "#b42362",
+    "domain": "Design",
+    "mode": "Hybrid",
+    "location": "Bengaluru, KA",
+    "stipend": 30000,
+    "stipendDisplay": "₹30,000/mo",
+    "paid": true,
+    "duration": "4 months",
+    "durationMonths": 4,
+    "postedDate": "2026-12-08",
+    "deadline": "2027-01-05",
+    "skills": ["Figma", "Prototyping", "Design Systems", "User Research"],
+    "summary": "Craft intuitive onboarding flows, accessible color systems, and interactive prototypes for our learning platform.",
+    "responsibilities": [
+      "Create wireframes, low-fidelity flows, and polished Figma prototypes for student features.",
+      "Run 3–4 moderated usability sessions per sprint and summarize actionable findings.",
+      "Maintain color contrast compliance and token documentation inside the shared design system."
+    ],
+    "requirements": [
+      "Working knowledge of Figma auto-layout, components, and variants.",
+      "2–3 case studies explaining design decisions and trade-offs.",
+      "Curiosity about accessibility and inclusive visual design."
+    ],
+    "perks": ["Paid stipend", "MacBook provided", "Team design critiques", "Certificate of completion"]
+  },
+  {
+    "id": "int-003",
+    "title": "Data Analytics Intern",
+    "company": "Kaveri Health Labs",
+    "initials": "KH",
+    "brandColor": "#0f766e",
+    "domain": "Data Science",
+    "mode": "Hybrid",
+    "location": "Chennai, TN",
+    "stipend": 28000,
+    "stipendDisplay": "₹28,000/mo",
+    "paid": true,
+    "duration": "6 months",
+    "durationMonths": 6,
+    "postedDate": "2026-12-12",
+    "deadline": "2027-01-20",
+    "skills": ["SQL", "Python", "Data Visualization", "Statistics"],
+    "summary": "Analyze anonymized diagnostic turnaround metrics and turn raw operational tables into clear weekly executive insights.",
+    "responsibilities": [
+      "Write clean SQL queries to aggregate daily lab throughput and bottleneck trends.",
+      "Build reproducible Python notebooks to validate reporting metrics.",
+      "Present concise visual summaries to operations leads during Friday standups."
+    ],
+    "requirements": [
+      "Comfort with SQL joins, CTEs, and window functions.",
+      "Basic Python skills using pandas and matplotlib.",
+      "Strong attention to data accuracy and privacy."
+    ],
+    "perks": ["Paid stipend", "Lunch allowance", "Dedicated mentor", "Real-world healthcare dataset experience"]
+  },
+  {
+    "id": "int-004",
+    "title": "Backend API Intern",
+    "company": "Finbridge Systems",
+    "initials": "FB",
+    "brandColor": "#1e40af",
+    "domain": "Backend",
+    "mode": "On-site",
+    "location": "Hyderabad, TS",
+    "stipend": 42000,
+    "stipendDisplay": "₹42,000/mo",
+    "paid": true,
+    "duration": "6 months",
+    "durationMonths": 6,
+    "postedDate": "2026-12-14",
+    "deadline": "2027-01-18",
+    "skills": ["Node.js", "PostgreSQL", "REST APIs", "Testing"],
+    "summary": "Build reliable internal REST endpoints, write integration tests, and optimize query performance for ledger reporting tools.",
+    "responsibilities": [
+      "Design and implement validated JSON API endpoints with thorough error handling.",
+      "Write parameterized PostgreSQL queries and inspect slow query plans.",
+      "Add automated test coverage for core billing and reconciliation edge cases."
+    ],
+    "requirements": [
+      "Solid understanding of HTTP methods, status codes, and relational databases.",
+      "Experience building an API in Node.js, Python, or Java.",
+      "Familiarity with Git workflows and code reviews."
+    ],
+    "perks": ["Competitive stipend", "Commute reimbursement", "Engineering book budget", "Full-time conversion path"]
+  },
+  {
+    "id": "int-005",
+    "title": "Cloud & DevOps Intern",
+    "company": "OrbitGrid Infra",
+    "initials": "OG",
+    "brandColor": "#6d28d9",
+    "domain": "Cloud & DevOps",
+    "mode": "Remote",
+    "location": "Remote (India)",
+    "stipend": 40000,
+    "stipendDisplay": "₹40,000/mo",
+    "paid": true,
+    "duration": "4 months",
+    "durationMonths": 4,
+    "postedDate": "2026-12-11",
+    "deadline": "2027-01-25",
+    "skills": ["Linux", "Docker", "GitHub Actions", "CI/CD"],
+    "summary": "Automate build pipelines, containerize internal services, and help monitor staging environments for reliability.",
+    "responsibilities": [
+      "Maintain GitHub Actions workflows for automated linting, tests, and preview deploys.",
+      "Write clean Dockerfiles and optimize image sizes for development services.",
+      "Document deployment runbooks and basic incident response checklists."
+    ],
+    "requirements": [
+      "Comfortable working on the Linux command line and shell scripting.",
+      "Basic understanding of Docker containers and CI/CD pipelines.",
+      "Interest in observability, reliability, and infrastructure automation."
+    ],
+    "perks": ["Paid stipend", "Cloud certification voucher", "Async-friendly schedule", "Weekly tech talks"]
+  },
+  {
+    "id": "int-006",
+    "title": "Cybersecurity Analyst Intern",
+    "company": "VaultShield Security",
+    "initials": "VS",
+    "brandColor": "#0f172a",
+    "domain": "Cybersecurity",
+    "mode": "Hybrid",
+    "location": "Pune, MH",
+    "stipend": 32000,
+    "stipendDisplay": "₹32,000/mo",
+    "paid": true,
+    "duration": "6 months",
+    "durationMonths": 6,
+    "postedDate": "2026-12-09",
+    "deadline": "2027-01-10",
+    "skills": ["OWASP Top 10", "Networking", "Log Analysis", "Python"],
+    "summary": "Assist security engineers with triage checklists, vulnerability reproduction notes, and secure code review automation.",
+    "responsibilities": [
+      "Review flagged dependency alerts and document remediation guidance for developers.",
+      "Verify common web security controls against OWASP Top 10 checklists.",
+      "Build lightweight Python helpers to summarize staging log anomalies."
+    ],
+    "requirements": [
+      "Foundational knowledge of HTTP, DNS, TLS, and common web vulnerabilities.",
+      "Analytical mindset and clear technical note-taking skills.",
+      "Commitment to ethical security practices."
+    ],
+    "perks": ["Paid stipend", "CTF learning hours", "Security mentorship", "Conference pass support"]
+  },
+  {
+    "id": "int-007",
+    "title": "Mobile App Development Intern",
+    "company": "CommuteMate",
+    "initials": "CM",
+    "brandColor": "#c2410c",
+    "domain": "Mobile",
+    "mode": "Remote",
+    "location": "Remote (India)",
+    "stipend": 26000,
+    "stipendDisplay": "₹26,000/mo",
+    "paid": true,
+    "duration": "3 months",
+    "durationMonths": 3,
+    "postedDate": "2026-12-15",
+    "deadline": "2027-01-28",
+    "skills": ["Flutter", "Dart", "REST APIs", "State Management"],
+    "summary": "Improve transit stop discovery screens, offline caching, and accessible tap targets for our student commuter app.",
+    "responsibilities": [
+      "Translate Figma mockups into responsive Flutter widgets for Android and iOS.",
+      "Implement loading, empty, and offline retry states for live route feeds.",
+      "Verify touch target sizes, dynamic text scaling, and TalkBack labels."
+    ],
+    "requirements": [
+      "Hands-on experience building at least one app with Flutter, Kotlin, or Swift.",
+      "Understanding of REST API integration and local storage.",
+      "Eye for smooth transitions and crisp layout alignment."
+    ],
+    "perks": ["Paid stipend", "Remote setup allowance", "Play Store release credit", "Flexible exam leave"]
+  },
+  {
+    "id": "int-008",
+    "title": "Product Management Intern",
+    "company": "EduSpark Learning",
+    "initials": "ES",
+    "brandColor": "#0369a1",
+    "domain": "Product",
+    "mode": "Hybrid",
+    "location": "Mumbai, MH",
+    "stipend": 25000,
+    "stipendDisplay": "₹25,000/mo",
+    "paid": true,
+    "duration": "3 months",
+    "durationMonths": 3,
+    "postedDate": "2026-12-13",
+    "deadline": "2027-01-08",
+    "skills": ["Product Specs", "Analytics", "User Interviews", "Prioritization"],
+    "summary": "Partner with engineers and designers to define student-facing features, track adoption metrics, and write crisp PRDs.",
+    "responsibilities": [
+      "Draft concise product requirement documents with clear acceptance criteria.",
+      "Interview learners weekly to surface friction across assignment submissions.",
+      "Coordinate release checklists and summarize post-launch funnel metrics."
+    ],
+    "requirements": [
+      "Structured problem-solving and crisp writing ability.",
+      "Comfort interpreting basic spreadsheet metrics and cohort charts.",
+      "High empathy for student users and collaborative teams."
+    ],
+    "perks": ["Paid stipend", "Direct founder mentorship", "Cross-functional exposure", "Letter of recommendation"]
+  },
+  {
+    "id": "int-009",
+    "title": "Open-Source Web Accessibility Intern",
+    "company": "CivicWeb Collective",
+    "initials": "CW",
+    "brandColor": "#15803d",
+    "domain": "Frontend",
+    "mode": "Remote",
+    "location": "Remote (Global)",
+    "stipend": 0,
+    "stipendDisplay": "Unpaid (Fellowship)",
+    "paid": false,
+    "duration": "2 months",
+    "durationMonths": 2,
+    "postedDate": "2026-12-06",
+    "deadline": "2027-01-03",
+    "skills": ["WCAG 2.2", "ARIA", "Semantic HTML", "Screen Readers"],
+    "summary": "Volunteer fellowship focused on auditing public-interest web templates and shipping open-source accessibility fixes.",
+    "responsibilities": [
+      "Audit community HTML templates for landmark structure, labels, and contrast.",
+      "Submit clean pull requests fixing keyboard traps and focus visibility bugs.",
+      "Publish short beginner-friendly guides on practical ARIA patterns."
+    ],
+    "requirements": [
+      "Passionate about web accessibility and open-source collaboration.",
+      "Solid HTML and CSS fundamentals.",
+      "Willingness to test pages with keyboard-only navigation and NVDA/VoiceOver."
+    ],
+    "perks": ["Public open-source credit", "Verified fellowship certificate", "Weekly mentor office hours", "Flexible part-time commitment"]
+  },
+  {
+    "id": "int-010",
+    "title": "Machine Learning Research Intern",
+    "company": "VedaAI Foundry",
+    "initials": "VF",
+    "brandColor": "#4338ca",
+    "domain": "Data Science",
+    "mode": "On-site",
+    "location": "Bengaluru, KA",
+    "stipend": 48000,
+    "stipendDisplay": "₹48,000/mo",
+    "paid": true,
+    "duration": "6 months",
+    "durationMonths": 6,
+    "postedDate": "2026-12-16",
+    "deadline": "2027-02-02",
+    "skills": ["Python", "PyTorch", "NLP", "Evaluation"],
+    "summary": "Benchmark multilingual text classification models and build transparent error-analysis dashboards for research reviews.",
+    "responsibilities": [
+      "Prepare clean evaluation splits and run reproducible baseline experiments.",
+      "Track latency, accuracy, and slice-level errors across regional languages.",
+      "Write concise literature summaries and share weekly lab updates."
+    ],
+    "requirements": [
+      "Strong Python fundamentals and experience with PyTorch or scikit-learn.",
+      "Solid grounding in probability, linear algebra, and evaluation metrics.",
+      "Clear documentation habits for experiment tracking."
+    ],
+    "perks": ["High stipend", "GPU compute credits", "Paper co-authorship opportunity", "Meals on campus"]
+  },
+  {
+    "id": "int-011",
+    "title": "Design Systems Engineering Intern",
+    "company": "Canvasly Works",
+    "initials": "CL",
+    "brandColor": "#9333ea",
+    "domain": "Design",
+    "mode": "Remote",
+    "location": "Remote (India)",
+    "stipend": 34000,
+    "stipendDisplay": "₹34,000/mo",
+    "paid": true,
+    "duration": "4 months",
+    "durationMonths": 4,
+    "postedDate": "2026-12-07",
+    "deadline": "2027-01-15",
+    "skills": ["CSS Variables", "Figma Tokens", "HTML", "Documentation"],
+    "summary": "Bridge design and engineering by turning visual style tokens into documented, reusable CSS primitives and usage examples.",
+    "responsibilities": [
+      "Synchronize typography, color, and spacing variables between Figma and CSS.",
+      "Build interactive documentation pages demonstrating hover, active, disabled, and error states.",
+      "Verify contrast ratios across both light and dark themes."
+    ],
+    "requirements": [
+      "Strong CSS architecture skills including custom properties and responsive layouts.",
+      "Familiarity with Figma inspect workflows and token naming.",
+      "Passion for crisp UI craft and clean documentation."
+    ],
+    "perks": ["Paid stipend", "Fully remote", "Design + eng dual mentorship", "Hardware stipend"]
+  },
+  {
+    "id": "int-012",
+    "title": "Backend Platform Intern (Python)",
+    "company": "GreenRoute Logistics",
+    "initials": "GR",
+    "brandColor": "#047857",
+    "domain": "Backend",
+    "mode": "On-site",
+    "location": "Coimbatore, TN",
+    "stipend": 22000,
+    "stipendDisplay": "₹22,000/mo",
+    "paid": true,
+    "duration": "3 months",
+    "durationMonths": 3,
+    "postedDate": "2026-12-17",
+    "deadline": "2027-01-30",
+    "skills": ["Python", "FastAPI", "SQL", "Git"],
+    "summary": "Support route-scheduling microservices, data validation scripts, and webhook monitoring for electric fleet dispatch.",
+    "responsibilities": [
+      "Build clean FastAPI endpoints with Pydantic validation and OpenAPI docs.",
+      "Write SQL scripts to check route completion summaries and exception logs.",
+      "Pair with senior engineers during code reviews and staging deployments."
+    ],
+    "requirements": [
+      "Hands-on Python programming experience and basic SQL fluency.",
+      "Understanding of JSON APIs and version control with Git.",
+      "Eagerness to learn production debugging and automated testing."
+    ],
+    "perks": ["Paid stipend", "Mentor-led code reviews", "Flexible college exam schedule", "Internship certificate"]
+  }
+]

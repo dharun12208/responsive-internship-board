@@ -1,0 +1,399 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Accessible, framework-free responsive internship board with keyword search, domain filtering, saved bookmarks, keyboard navigation, and empty/error states."
+    />
+    <title>Launchpad — Responsive Internship Board</title>
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23254edb'/%3E%3Cpath d='M9 21V11h3v7h5v3H9zm11 0V11h3v10h-3z' fill='%23ffffff'/%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#listings-section">Skip to internship listings</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="./index.html" aria-label="Launchpad Internship Board home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path
+                d="M5 17V7h3v7.2h5.2V17H5Zm11 0V7h3v10h-3Z"
+                fill="currentColor"
+              />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <strong>Launchpad</strong>
+            <span class="brand-sub">Internship Board</span>
+          </span>
+        </a>
+
+        <nav class="header-actions" aria-label="Primary actions">
+          <button
+            type="button"
+            id="saved-toggle"
+            class="btn btn-ghost saved-nav-btn"
+            aria-pressed="false"
+          >
+            <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M6.5 4.5h11a1 1 0 0 1 1 1v14.2a.5.5 0 0 1-.8.4L12 15.8l-5.7 4.3a.5.5 0 0 1-.8-.4V5.5a1 1 0 0 1 1-1Z"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <span>Saved</span>
+            <span id="saved-count" class="count-pill" aria-label="0 saved internships">0</span>
+          </button>
+
+          <button
+            type="button"
+            id="theme-toggle"
+            class="btn btn-icon"
+            aria-label="Switch to dark theme"
+            aria-pressed="false"
+            title="Toggle dark mode"
+          >
+            <svg class="icon icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M20.5 14.3A8.5 8.5 0 0 1 9.7 3.5a8.5 8.5 0 1 0 10.8 10.8Z"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+            </svg>
+            <svg class="icon icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="2" />
+              <path
+                d="M12 2.5v2.2M12 19.3v2.2M4.7 4.7l1.6 1.6M17.7 17.7l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.7 19.3l1.6-1.6M17.7 6.3l1.6-1.6"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">Verified student roles · Updated weekly</p>
+            <h1 id="hero-title">Find an internship built for real growth</h1>
+            <p class="hero-subtitle">
+              Browse curated software, data, design, and product internships across remote,
+              hybrid, and on-site teams. Search instantly, filter by domain, and save roles
+              with full keyboard support.
+            </p>
+          </div>
+
+          <dl class="hero-stats" aria-label="Board summary">
+            <div class="stat-item">
+              <dt>Roles</dt>
+              <dd id="stat-total">—</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Domains</dt>
+              <dd id="stat-domains">—</dd>
+            </div>
+            <div class="stat-item">
+              <dt>Paid</dt>
+              <dd id="stat-paid">—</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="controls-section" aria-label="Search and filters">
+        <div class="container">
+          <form id="filter-form" class="filter-panel" role="search" aria-label="Filter internships" novalidate>
+            <div class="filter-row-primary">
+              <div class="field field-search">
+                <label for="search-input">Search roles, companies, or skills</label>
+                <div class="search-control">
+                  <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+                    <path d="m20 20-3.8-3.8" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                  </svg>
+                  <input
+                    id="search-input"
+                    name="q"
+                    type="search"
+                    autocomplete="off"
+                    placeholder="Role, skill, or company…"
+                    aria-describedby="search-hint"
+                  />
+                  <button
+                    type="button"
+                    id="clear-search"
+                    class="search-clear"
+                    aria-label="Clear search query"
+                    hidden
+                  >
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                      <path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" />
+                    </svg>
+                  </button>
+                  <kbd class="kbd-hint" aria-hidden="true">/</kbd>
+                </div>
+                <span id="search-hint" class="sr-only">
+                  Press forward slash from anywhere to focus search, or Escape to clear.
+                </span>
+              </div>
+
+              <div class="field">
+                <label for="domain-filter">Domain</label>
+                <select id="domain-filter" name="domain">
+                  <option value="all">All domains</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="mode-filter">Work mode</label>
+                <select id="mode-filter" name="mode">
+                  <option value="all">Any mode</option>
+                  <option value="Remote">Remote</option>
+                  <option value="Hybrid">Hybrid</option>
+                  <option value="On-site">On-site</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="stipend-filter">Stipend</label>
+                <select id="stipend-filter" name="stipend">
+                  <option value="all">Any stipend</option>
+                  <option value="paid">Paid only</option>
+                  <option value="25000">₹25,000+ / mo</option>
+                  <option value="35000">₹35,000+ / mo</option>
+                  <option value="unpaid">Unpaid / Fellowship</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="sort-select">Sort by</label>
+                <select id="sort-select" name="sort">
+                  <option value="deadline">Soonest deadline</option>
+                  <option value="stipend-desc">Highest stipend</option>
+                  <option value="duration-asc">Shortest duration</option>
+                  <option value="title-asc">Role A–Z</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="chips-bar">
+              <div class="chips-scroll" id="domain-chips" role="group" aria-label="Quick filter by domain">
+                <!-- Populated dynamically -->
+              </div>
+              <button type="button" id="reset-filters-btn" class="btn btn-link" hidden>
+                Reset filters
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <section id="listings-section" class="listings-section" aria-labelledby="listings-heading" tabindex="-1">
+        <div class="container">
+          <div id="offline-banner" class="info-banner" role="note" hidden>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="2" />
+              <path d="M12 8v4m0 4h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+            <span>
+              Opened locally without an HTTP server — displaying the bundled backup dataset. Serve over HTTP (e.g.
+              <code>python -m http.server</code>) to fetch <code>data/internships.json</code> live.
+            </span>
+          </div>
+
+          <div class="results-bar">
+            <div>
+              <h2 id="listings-heading" class="sr-only">Internship listings</h2>
+              <p id="results-status" class="results-status" role="status" aria-live="polite" aria-atomic="true">
+                Loading internships…
+              </p>
+            </div>
+            <div id="active-filters" class="active-filters" aria-label="Active filters"></div>
+          </div>
+
+          <!-- Loading Skeleton State -->
+          <div id="loading-state" class="cards-grid" aria-busy="true" aria-label="Loading internship listings">
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+            <div class="skeleton-card" aria-hidden="true"></div>
+          </div>
+
+          <!-- Error State -->
+          <div id="error-state" class="state-card state-error" role="alert" hidden>
+            <div class="state-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <path
+                  d="M12 9v4m0 4h.01M10.3 3.9 2.4 17.5A2 2 0 0 0 4.1 20.5h15.8a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                />
+              </svg>
+            </div>
+            <h3 id="error-title">Couldn’t load internship listings</h3>
+            <p id="error-message" class="state-description">
+              We ran into a problem fetching the dataset. Please check your connection and try again.
+            </p>
+            <p id="error-detail" class="state-code" hidden></p>
+            <div class="state-actions">
+              <button type="button" id="retry-btn" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path
+                    d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5M20 4v4.5h-4.5M20 12a8 8 0 0 1-13.7 5.6L4 15.5M4 20v-4.5h4.5"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  />
+                </svg>
+                Retry loading
+              </button>
+              <button type="button" id="load-backup-btn" class="btn btn-secondary">
+                Use offline snapshot
+              </button>
+            </div>
+          </div>
+
+          <!-- Empty State -->
+          <div id="empty-state" class="state-card state-empty" role="status" hidden>
+            <div class="state-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+                <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" />
+                <path d="m20 20-3.8-3.8M8.5 11h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3 id="empty-title">No matching internships found</h3>
+            <p id="empty-message" class="state-description">
+              Try broadening your search keywords or clearing one of the active filters.
+            </p>
+            <div class="state-actions">
+              <button type="button" id="empty-reset-btn" class="btn btn-primary">
+                Reset all filters
+              </button>
+              <button type="button" id="empty-show-all-btn" class="btn btn-secondary" hidden>
+                Browse all roles
+              </button>
+            </div>
+          </div>
+
+          <!-- Cards Grid -->
+          <ul id="internship-list" class="cards-grid" role="list" hidden></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-meta">
+          <p>
+            <strong>Launchpad</strong> — Responsive Internship Board built with semantic HTML, CSS Grid, and vanilla
+            JavaScript (no framework).
+          </p>
+          <p class="footer-shortcuts">
+            Keyboard: <kbd>/</kbd> Search · <kbd>←</kbd><kbd>→</kbd> Domain chips · <kbd>Esc</kbd> Clear / Close
+          </p>
+        </div>
+
+        <div class="footer-controls" aria-label="Demo state controls">
+          <span class="footer-controls-label">Review states:</span>
+          <button type="button" id="simulate-error-btn" class="btn btn-small btn-secondary">
+            Preview error state
+          </button>
+          <button type="button" id="reload-live-btn" class="btn btn-small btn-ghost">
+            Reload JSON
+          </button>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Accessible Role Detail Dialog -->
+    <dialog id="detail-dialog" class="detail-dialog" aria-labelledby="dialog-title" aria-describedby="dialog-company">
+      <div class="dialog-panel">
+        <div class="dialog-header">
+          <div class="dialog-identity">
+            <span id="dialog-initials" class="company-badge company-badge-lg" aria-hidden="true"></span>
+            <div>
+              <p id="dialog-domain-badge" class="domain-tag"></p>
+              <h2 id="dialog-title" class="dialog-title"></h2>
+              <p id="dialog-company" class="dialog-company"></p>
+            </div>
+          </div>
+          <button type="button" id="dialog-close-btn" class="btn btn-icon dialog-close" aria-label="Close role details">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M18 6 6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+            </svg>
+          </button>
+        </div>
+
+        <div class="dialog-body">
+          <dl id="dialog-meta" class="dialog-meta"></dl>
+
+          <div class="dialog-section">
+            <h3>About the role</h3>
+            <p id="dialog-summary"></p>
+          </div>
+
+          <div class="dialog-section">
+            <h3>What you’ll do</h3>
+            <ul id="dialog-responsibilities" class="detail-list"></ul>
+          </div>
+
+          <div class="dialog-section">
+            <h3>What we look for</h3>
+            <ul id="dialog-requirements" class="detail-list"></ul>
+          </div>
+
+          <div class="dialog-section">
+            <h3>Skills</h3>
+            <ul id="dialog-skills" class="skills-list" role="list"></ul>
+          </div>
+
+          <div class="dialog-section">
+            <h3>Perks</h3>
+            <ul id="dialog-perks" class="perks-list" role="list"></ul>
+          </div>
+
+          <div id="apply-feedback" class="apply-feedback" role="status" aria-live="polite" hidden></div>
+        </div>
+
+        <div class="dialog-footer">
+          <button type="button" id="dialog-save-btn" class="btn btn-secondary" aria-pressed="false">
+            Save role
+          </button>
+          <button type="button" id="dialog-apply-btn" class="btn btn-primary">
+            Apply now (Demo)
+          </button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Toast Region -->
+    <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true" hidden></div>
+
+    <script src="./js/app.js" defer></script>
+  </body>
+</html>
